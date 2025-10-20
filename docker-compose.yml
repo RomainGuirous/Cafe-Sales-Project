@@ -1,0 +1,19 @@
+services:
+
+  pipeline-runner:
+    build:
+      context: .
+      target: pipeline
+    container_name: pipeline_container
+    volumes:
+      - data:/app/data # named volume (fixé lors du build image)
+      # - ./data:/data # bind-mount (dossier lié au container)
+
+  test-runner:
+    build:
+      context: .
+      target: test
+    container_name: test_container
+
+volumes:
+  data:
