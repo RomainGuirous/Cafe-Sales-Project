@@ -8,7 +8,7 @@ venv/
 .env/
 
 # Ignore data and logs
-data/
+*.csv
 logs/
 
 # Ignore Docker-related files
